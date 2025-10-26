@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bens OrderHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">Bens OrderHub <span></span></div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#" class="btn">Get Started</a>
+
+      <!-- Mobile Menu Icon -->
+      <div class="menu-toggle" id="menu-toggle">
+        ☰
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+  <div class="hero-container">
+    <div class="hero-text">
+      <h1>Streamline Your Online Orders with <span>Bens OrderHub</span></h1>
+      <p>
+        Manage orders, track deliveries, and boost efficiency—all from one simple, powerful platform.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">Get Started</a>
+        <a href="#" class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://cdn-icons-png.flaticon.com/512/3063/3063826.png" alt="Order management illustration">
+    </div>
+  </div>
+</section>
+
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const navbar = document.querySelector('.navbar');
+    menuToggle.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
+
+  <section class="features">
+  <div class="features-container">
+    <h2 class="section-title">Powerful Features for Smarter Order Management</h2>
+    <p class="section-subtitle">
+      Everything you need to manage, track, and optimize your online orders—all in one platform.
+    </p>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/992/992700.png" alt="Real-time tracking icon">
+        <h3>Real-Time Order Tracking</h3>
+        <p>Track orders instantly and provide customers with live updates for every transaction.</p>
+      </div>
+
+      <div class="feature-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2721/2721293.png" alt="Secure payments icon">
+        <h3>Secure Payments</h3>
+        <p>Accept payments safely with our fully encrypted and PCI-compliant system.</p>
+      </div>
+
+      <div class="feature-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Analytics dashboard icon">
+        <h3>Analytics Dashboard</h3>
+        <p>Gain insights into your business with real-time sales and performance analytics.</p>
+      </div>
+
+      <div class="feature-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1256/1256650.png" alt="Customer management icon">
+        <h3>Customer Management</h3>
+        <p>Build relationships and manage all your customer data from one simple interface.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how-it-works">
+  <div class="how-container">
+    <h2 class="section-title">How It Works</h2>
+    <p class="section-subtitle">
+      Get started with OrderHub Pro in just three simple steps.
+    </p>
+
+    <div class="steps">
+      <div class="step-card">
+        <div class="step-number">1</div>
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828817.png" alt="Sign Up">
+        <h3>Sign Up</h3>
+        <p>Create your free account and set up your business profile in minutes.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">2</div>
+        <img src="https://cdn-icons-png.flaticon.com/512/2821/2821637.png" alt="Add Products">
+        <h3>Add Products</h3>
+        <p>Connect your store and upload your products with ease.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">3</div>
+        <img src="https://cdn-icons-png.flaticon.com/512/1029/1029183.png" alt="Process Orders">
+        <h3>Start Processing Orders</h3>
+        <p>Track and manage your orders efficiently from one smart dashboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="testimonials-container">
+    <h2 class="section-title">What Our Clients Say</h2>
+    <p class="section-subtitle">
+      Thousands of businesses trust Bens OrderHub to simplify their order management.
+    </p>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Client photo">
+        <p class="testimonial-text">
+          “Bens Bens OrderHub made managing 500+ daily orders effortless. The dashboard is super intuitive!”
+        </p>
+        <h3>Maria D.</h3>
+        <span class="client-role">E-commerce Store Owner</span>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140061.png" alt="Client photo">
+        <p class="testimonial-text">
+          “Our delivery times improved by 30% since switching to Bens OrderHub. Highly recommend!”
+        </p>
+        <h3>James L.</h3>
+        <span class="client-role">Logistics Manager</span>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140037.png" alt="Client photo">
+        <p class="testimonial-text">
+          “The analytics tools helped me understand customer trends and boost repeat sales.”
+        </p>
+        <h3>Ella R.</h3>
+        <span class="client-role">Small Business Owner</span>
+        <div class="stars">★★★★☆</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="pricing">
+  <div class="pricing-container">
+    <h2 class="section-title">Choose Your Plan</h2>
+    <p class="section-subtitle">
+      Flexible pricing to fit businesses of all sizes. Start free and upgrade anytime.
+    </p>
+
+    <div class="pricing-grid">
+      <!-- Starter Plan -->
+      <div class="pricing-card">
+        <h3>Starter</h3>
+        <p class="price">₱0<span>/mo</span></p>
+        <ul>
+          <li>✔ 50 Orders per month</li>
+          <li>✔ Basic Analytics</li>
+          <li>✔ Email Support</li>
+          <li>✖ Custom Branding</li>
+        </ul>
+        <a href="#" class="btn-outline">Get Started</a>
+      </div>
+
+      <!-- Pro Plan -->
+      <div class="pricing-card featured">
+        <h3>Pro</h3>
+        <p class="price">₱200<span>/mo</span></p>
+        <ul>
+          <li>✔ Unlimited Orders</li>
+          <li>✔ Advanced Analytics</li>
+          <li>✔ Priority Support</li>
+          <li>✔ Custom Branding</li>
+        </ul>
+        <a href="#" class="btn-primary">Start Free Trial</a>
+        <div class="tag">Most Popular</div>
+      </div>
+
+      <!-- Enterprise Plan -->
+      <div class="pricing-card">
+        <h3>Enterprise</h3>
+        <p class="price">₱500<span>/mo</span></p>
+        <ul>
+          <li>✔ Unlimited Orders</li>
+          <li>✔ Dedicated Manager</li>
+          <li>✔ API Integration</li>
+          <li>✔ Premium Support</li>
+        </ul>
+        <a href="#" class="btn-outline">Contact Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta-container">
+    <h2>Ready to Streamline Your Online Orders?</h2>
+    <p>Join thousands of businesses using OrderHub Pro to manage and grow their sales effortlessly.</p>
+    <a href="#" class="cta-btn">Get Started Today</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Brand Column -->
+    <div class="footer-col">
+      <h3 class="footer-logo">OrderHub <span>Pro</span></h3>
+      <p class="footer-desc">
+        Simplifying online order management — organize, track, and deliver with ease.
+      </p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Links Column -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">How It Works</a></li>
+        <li><a href="#">Testimonials</a></li>
+      </ul>
+    </div>
+
+    <!-- Support Column -->
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Column -->
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Email: <a href="mailto:support@orderhubpro.com">ballena@bensorderhub1.com</a></p>
+      <p>Phone: 09327738239</p>
+      <p>Address: Sultan Kudarat, Tacurong City</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 OrderHub Pro. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
